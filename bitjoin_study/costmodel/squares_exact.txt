@@ -1,0 +1,5 @@
+window [10^25, 1.23*10^25): n in [3162277660169, 3507135583351), n odd and coprime to all odd primes <= 379
+count      = 32347117619   (= 16173563019 + 16173554600, split at n = 3334706621760)
+sum n      = 10033734205753084333   (mod 2^64)
+sum n^2    = 8849678780378298483   (mod 2^64; this is the sum of the squares N themselves mod 2^64)
+xor n      = 3234850989319

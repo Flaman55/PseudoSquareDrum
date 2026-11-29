@@ -1,0 +1,3223 @@
+{
+ "seed": 2026,
+ "sizes": {
+  "R": 170,
+  "A": 110,
+  "BIG": 3,
+  "N>2^53": 12
+ },
+ "zthr": 5.0,
+ "baseline": {
+  "u": [
+   7.643939393939398,
+   0.0
+  ],
+  "cell": [
+   6.071800582585212,
+   0.0
+  ],
+  "cellk": [
+   6.5886334908014454,
+   0.0
+  ]
+ },
+ "rows": [
+  {
+   "name": "drop_j_first",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "j = 0 never processed",
+   "counts": {
+    "i": {
+     "R": 53,
+     "A": 8,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 52,
+     "A": 6,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 129,
+     "A": 41,
+     "BIG": 3,
+     "N>2^53": 8
+    },
+    "ivo": {
+     "R": 129,
+     "A": 41,
+     "BIG": 3,
+     "N>2^53": 8
+    },
+    "ivc": {
+     "R": 67,
+     "A": 11,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.766407393562299,
+   "z_high": 0.0
+  },
+  {
+   "name": "drop_j_first",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "j = 0 never processed",
+   "counts": {
+    "i": {
+     "R": 53,
+     "A": 8,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 52,
+     "A": 6,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 129,
+     "A": 41,
+     "BIG": 3,
+     "N>2^53": 8
+    },
+    "ivo": {
+     "R": 129,
+     "A": 41,
+     "BIG": 3,
+     "N>2^53": 8
+    },
+    "ivc": {
+     "R": 67,
+     "A": 11,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.982412173644238,
+   "z_high": 0.0
+  },
+  {
+   "name": "drop_j_last",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "j = 3 never processed",
+   "counts": {
+    "i": {
+     "R": 51,
+     "A": 18,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 51,
+     "A": 18,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 107,
+     "A": 74,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "ivo": {
+     "R": 50,
+     "A": 64
+    },
+    "ivc": {
+     "R": 56,
+     "A": 25,
+     "BIG": 3
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.485465528058832,
+   "z_high": -0.08994267813935294
+  },
+  {
+   "name": "drop_j_last",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "j = 3 never processed",
+   "counts": {
+    "i": {
+     "R": 51,
+     "A": 18,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 51,
+     "A": 18,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 107,
+     "A": 74,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "ivo": {
+     "R": 50,
+     "A": 64
+    },
+    "ivc": {
+     "R": 56,
+     "A": 25,
+     "BIG": 3
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 4.358120921168247,
+   "z_high": -0.08994267813935294
+  },
+  {
+   "name": "two_j_per_chunk",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "exactly two j per chunk, chosen from U0 (j in {1,2} if U0 < M else {2,3})",
+   "counts": {
+    "i": {
+     "R": 80,
+     "A": 16,
+     "BIG": 3,
+     "N>2^53": 10
+    },
+    "ii": {
+     "R": 80,
+     "A": 15,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 135,
+     "A": 48,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivo": {
+     "R": 133,
+     "A": 47,
+     "BIG": 3,
+     "N>2^53": 9
+    },
+    "ivc": {
+     "R": 96,
+     "A": 20,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.45685303915227,
+   "z_high": 0.0
+  },
+  {
+   "name": "two_j_per_chunk",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "exactly two j per chunk, chosen from U0 (j in {1,2} if U0 < M else {2,3})",
+   "counts": {
+    "i": {
+     "R": 80,
+     "A": 16,
+     "BIG": 3,
+     "N>2^53": 10
+    },
+    "ii": {
+     "R": 80,
+     "A": 15,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 135,
+     "A": 48,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivo": {
+     "R": 133,
+     "A": 47,
+     "BIG": 3,
+     "N>2^53": 9
+    },
+    "ivc": {
+     "R": 96,
+     "A": 20,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.725041402615349,
+   "z_high": 0.0
+  },
+  {
+   "name": "j0_first_chunk_only",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "j = 0 only gathered for chunk 0 (assumes HI <= chunk width)",
+   "counts": {
+    "i": {
+     "R": 26,
+     "A": 3,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 24,
+     "A": 2,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 69,
+     "A": 14,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "ivo": {
+     "R": 69,
+     "A": 14,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "ivc": {
+     "R": 34,
+     "A": 5,
+     "BIG": 3
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.665901465011821,
+   "z_high": 0.0
+  },
+  {
+   "name": "j0_first_chunk_only",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "j = 0 only gathered for chunk 0 (assumes HI <= chunk width)",
+   "counts": {
+    "i": {
+     "R": 26,
+     "A": 3,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 24,
+     "A": 2,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 69,
+     "A": 14,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "ivo": {
+     "R": 69,
+     "A": 14,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "ivc": {
+     "R": 34,
+     "A": 5,
+     "BIG": 3
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.266560675348734,
+   "z_high": 0.0
+  },
+  {
+   "name": "no_jM_shift",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "row index ignores -j*M mod q",
+   "counts": {
+    "i": {
+     "R": 128,
+     "A": 61,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 125,
+     "A": 58,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 113,
+     "A": 34,
+     "BIG": 3,
+     "N>2^53": 10
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": -0.5984848484848476,
+   "z_high": 0.0
+  },
+  {
+   "name": "no_jM_shift",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "row index ignores -j*M mod q",
+   "counts": {
+    "i": {
+     "R": 128,
+     "A": 61,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 125,
+     "A": 58,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 113,
+     "A": 34,
+     "BIG": 3,
+     "N>2^53": 10
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": -0.4020721832478284,
+   "z_high": 0.0
+  },
+  {
+   "name": "jM_sign",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "row index uses +j*M mod q instead of -j*M mod q",
+   "counts": {
+    "i": {
+     "R": 123,
+     "A": 62,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 122,
+     "A": 61,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 111,
+     "A": 35,
+     "BIG": 3,
+     "N>2^53": 9
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": -1.6287878787878767,
+   "z_high": 0.0
+  },
+  {
+   "name": "jM_sign",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "row index uses +j*M mod q instead of -j*M mod q",
+   "counts": {
+    "i": {
+     "R": 123,
+     "A": 62,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 122,
+     "A": 61,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 111,
+     "A": 35,
+     "BIG": 3,
+     "N>2^53": 9
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": -0.8706159774358246,
+   "z_high": 0.0
+  },
+  {
+   "name": "j_rows_swapped",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "rows (shifts) of the j-windows of a chunk mixed up (mirrored)",
+   "counts": {
+    "i": {
+     "R": 111,
+     "A": 55,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 110,
+     "A": 53,
+     "BIG": 3,
+     "N>2^53": 4
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 99,
+     "A": 27,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": -1.2424242424242415,
+   "z_high": -0.12427938083997794
+  },
+  {
+   "name": "j_rows_swapped",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "rows (shifts) of the j-windows of a chunk mixed up (mirrored)",
+   "counts": {
+    "i": {
+     "R": 111,
+     "A": 55,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 110,
+     "A": 53,
+     "BIG": 3,
+     "N>2^53": 4
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 99,
+     "A": 27,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": -0.12645818666665393,
+   "z_high": -0.12427938083997794
+  },
+  {
+   "name": "seg_index_as_j",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "segment index used instead of j for the row shift",
+   "counts": {
+    "i": {
+     "R": 84,
+     "A": 48,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ii": {
+     "R": 83,
+     "A": 47,
+     "BIG": 3,
+     "N>2^53": 4
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 82,
+     "A": 29,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 3.265151515151518,
+   "z_high": -0.06005970433468573
+  },
+  {
+   "name": "seg_index_as_j",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "segment index used instead of j for the row shift",
+   "counts": {
+    "i": {
+     "R": 84,
+     "A": 48,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ii": {
+     "R": 83,
+     "A": 47,
+     "BIG": 3,
+     "N>2^53": 4
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 82,
+     "A": 29,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 1.3342959952135698,
+   "z_high": -0.06005970433468573
+  },
+  {
+   "name": "win_hi_minus1",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "u-major window upper end: <= / < confusion, loses N = HI-1",
+   "counts": {
+    "i": {
+     "A": 36
+    },
+    "ii": {
+     "A": 35
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "A": 41
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.476780032032272,
+   "z_high": 0.0
+  },
+  {
+   "name": "win_lo_strict",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "u-major window lower end: > instead of >=, loses N = LO",
+   "counts": {
+    "i": {
+     "R": 3,
+     "A": 24
+    },
+    "ii": {
+     "R": 3,
+     "A": 23
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 4,
+     "A": 27,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.476780032032272,
+   "z_high": 0.0
+  },
+  {
+   "name": "win_hi_incl",
+   "variant": "u",
+   "kind": "FALSE",
+   "desc": "u-major window upper end: > instead of >=, admits N = HI",
+   "counts": {
+    "i": {
+     "A": 14,
+     "N>2^53": 1
+    },
+    "ii": {
+     "A": 12
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "A": 15,
+     "N>2^53": 2
+    },
+    "ivd": {},
+    "vw": {
+     "A": 14,
+     "N>2^53": 1
+    },
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.748686587980835,
+   "z_high": 0.041814820188223946
+  },
+  {
+   "name": "empty_window_break",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "u-major: an empty window ends the u loop (break instead of continue)",
+   "counts": {
+    "i": {
+     "R": 73,
+     "A": 34,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 69,
+     "A": 34,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 85,
+     "A": 39,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.3648077788119055,
+   "z_high": -0.09098358215325296
+  },
+  {
+   "name": "cell_win_lo_strict",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "cell-major exact window check: LO < N instead of LO <= N",
+   "counts": {
+    "i": {
+     "R": 3,
+     "A": 24
+    },
+    "ii": {
+     "R": 3,
+     "A": 23
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.053590884829432,
+   "z_high": 0.0
+  },
+  {
+   "name": "cell_no_window_check",
+   "variant": "cell",
+   "kind": "FALSE",
+   "desc": "cell-major: survivors are not window-checked",
+   "counts": {
+    "i": {
+     "R": 118,
+     "A": 73,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "ii": {
+     "R": 118,
+     "A": 73,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": 6.295347933674708,
+   "z_high": 59.08127748902301
+  },
+  {
+   "name": "mask_last_word",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "last-word mask (1<<(hi&63))-1: zero when hi is a multiple of 64",
+   "counts": {
+    "i": {
+     "R": 21,
+     "A": 3,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 21,
+     "A": 3,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {
+     "R": 23,
+     "A": 3,
+     "BIG": 3
+    },
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.849910063607181,
+   "z_high": 0.0
+  },
+  {
+   "name": "mask_first_word",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "first-word mask shifted by one bit too many (loses the first v of the window)",
+   "counts": {
+    "i": {
+     "R": 125,
+     "A": 75,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ii": {
+     "R": 123,
+     "A": 74,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {
+     "R": 138,
+     "A": 83,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 3.6064331304799087,
+   "z_high": 0.0
+  },
+  {
+   "name": "first_bit_only",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "only the lowest set bit of each 64-bit word is extracted",
+   "counts": {
+    "i": {
+     "R": 94,
+     "A": 26,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ii": {
+     "R": 93,
+     "A": 26,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {
+     "R": 94,
+     "A": 27,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.643939393939398,
+   "z_high": -0.0994465451507603
+  },
+  {
+   "name": "first_bit_only",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "only the lowest set bit of each 64-bit word is extracted",
+   "counts": {
+    "i": {
+     "R": 100,
+     "A": 39,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ii": {
+     "R": 99,
+     "A": 39,
+     "BIG": 3,
+     "N>2^53": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {
+     "R": 121,
+     "A": 74,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.7795811138075734,
+   "z_high": -0.10380439265936624
+  },
+  {
+   "name": "zero_is_square",
+   "variant": "u",
+   "kind": "FALSE",
+   "desc": "residue 0 treated as a square by the funnel (rows and sequential rings; drum lists unaffected)",
+   "counts": {
+    "i": {
+     "R": 114,
+     "A": 31,
+     "BIG": 3,
+     "N>2^53": 10
+    },
+    "ii": {
+     "R": 112,
+     "A": 30,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {
+     "R": 162,
+     "A": 109,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": 11.593434343434344,
+   "z_high": 41.47583777671321
+  },
+  {
+   "name": "zero_is_square",
+   "variant": "cell",
+   "kind": "FALSE",
+   "desc": "residue 0 treated as a square by the funnel (rows and sequential rings; drum lists unaffected)",
+   "counts": {
+    "i": {
+     "R": 114,
+     "A": 31,
+     "BIG": 3,
+     "N>2^53": 10
+    },
+    "ii": {
+     "R": 112,
+     "A": 30,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {
+     "R": 162,
+     "A": 109,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": 13.295943446836537,
+   "z_high": 38.34530848333359
+  },
+  {
+   "name": "rot_direction",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "row builder rotates the Legendre word the wrong way",
+   "counts": {
+    "i": {
+     "R": 121,
+     "A": 61,
+     "BIG": 3,
+     "N>2^53": 9
+    },
+    "ii": {
+     "R": 120,
+     "A": 61,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 96,
+     "A": 29,
+     "BIG": 3,
+     "N>2^53": 9
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": -1.1559627552727394,
+   "z_high": 0.0
+  },
+  {
+   "name": "rot_direction",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "row builder rotates the Legendre word the wrong way",
+   "counts": {
+    "i": {
+     "R": 121,
+     "A": 61,
+     "BIG": 3,
+     "N>2^53": 9
+    },
+    "ii": {
+     "R": 120,
+     "A": 61,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 96,
+     "A": 29,
+     "BIG": 3,
+     "N>2^53": 9
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": -1.2596118410414197,
+   "z_high": 0.0
+  },
+  {
+   "name": "rows_sign_flipped",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "rows built from chi(-x): invisible for q = 1 mod 4, fatal for q = 3 mod 4",
+   "counts": {
+    "i": {
+     "R": 111,
+     "A": 57,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 109,
+     "A": 57,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 86,
+     "A": 21,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": -9.025099293544496,
+   "z_high": 0.0
+  },
+  {
+   "name": "rows_sign_flipped",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "rows built from chi(-x): invisible for q = 1 mod 4, fatal for q = 3 mod 4",
+   "counts": {
+    "i": {
+     "R": 111,
+     "A": 57,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 109,
+     "A": 57,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 86,
+     "A": 21,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": -5.911361205004351,
+   "z_high": 0.0
+  },
+  {
+   "name": "field_overflow",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "carried residue field too narrow (6 bits): residues fit, but unreduced sums of rings q >= 37 carry into the next ring",
+   "counts": {
+    "i": {
+     "R": 38,
+     "A": 10,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 37,
+     "A": 10,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 26,
+     "BIG": 3
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.643939393939398,
+   "z_high": 0.0
+  },
+  {
+   "name": "field_overflow",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "carried residue field too narrow (6 bits): residues fit, but unreduced sums of rings q >= 37 carry into the next ring",
+   "counts": {
+    "i": {
+     "R": 38,
+     "A": 10,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 37,
+     "A": 10,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 26,
+     "BIG": 3
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.071800582585212,
+   "z_high": 0.0
+  },
+  {
+   "name": "row_ext_short",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "row table holds 2q rows per ring: unreduced index + j shift runs into the next ring",
+   "counts": {
+    "i": {
+     "R": 83,
+     "A": 32,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "ii": {
+     "R": 82,
+     "A": 32,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 40,
+     "A": 4,
+     "BIG": 3
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": -93.8309391290686,
+   "z_high": -0.0718916551853131
+  },
+  {
+   "name": "row_ext_short",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "row table holds 2q rows per ring: unreduced index + j shift runs into the next ring",
+   "counts": {
+    "i": {
+     "R": 83,
+     "A": 32,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "ii": {
+     "R": 82,
+     "A": 32,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 40,
+     "A": 4,
+     "BIG": 3
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": -111.32515776889872,
+   "z_high": -0.0718916551853131
+  },
+  {
+   "name": "bp_ring_skipped",
+   "variant": "u",
+   "kind": "FALSE",
+   "desc": "first bit-parallel ring never ANDed (off-by-one in the ring loop)",
+   "counts": {
+    "i": {
+     "R": 110,
+     "A": 29,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ii": {
+     "R": 104,
+     "A": 28,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 115,
+     "A": 36,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.898046382183184,
+   "z_high": 4.61612565339062
+  },
+  {
+   "name": "bp_ring_skipped",
+   "variant": "cell",
+   "kind": "FALSE",
+   "desc": "first bit-parallel ring never ANDed (off-by-one in the ring loop)",
+   "counts": {
+    "i": {
+     "R": 110,
+     "A": 29,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ii": {
+     "R": 104,
+     "A": 28,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {
+     "R": 115,
+     "A": 36,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 4.6173040215429015,
+   "z_high": 4.61612565339062
+  },
+  {
+   "name": "row_tail_not_flushed",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "row builder never flushes the last partial 64-column group (bits of the last n mod 64 slots stay 0)",
+   "counts": {
+    "i": {
+     "R": 78,
+     "A": 38,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 76,
+     "A": 38,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {
+     "R": 111,
+     "A": 78,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": -54.45087166448618,
+   "z_high": -0.05278028646457481
+  },
+  {
+   "name": "row_tail_not_flushed",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "row builder never flushes the last partial 64-column group (bits of the last n mod 64 slots stay 0)",
+   "counts": {
+    "i": {
+     "R": 78,
+     "A": 38,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 76,
+     "A": 38,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {
+     "R": 111,
+     "A": 78,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": true,
+   "z_low": -78.06519746942651,
+   "z_high": -0.05278028646457481
+  },
+  {
+   "name": "chunk_boundary_u",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "gather loses a u exactly equal to the chunk start",
+   "counts": {
+    "i": {
+     "R": 6,
+     "A": 22,
+     "N>2^53": 1
+    },
+    "ii": {
+     "R": 6,
+     "A": 22
+    },
+    "iva": {
+     "R": 11,
+     "A": 34,
+     "N>2^53": 1
+    },
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 7,
+     "A": 27,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.191529720801193,
+   "z_high": 0.0
+  },
+  {
+   "name": "chunk_boundary_u",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "gather loses a u exactly equal to the chunk start",
+   "counts": {
+    "i": {
+     "R": 6,
+     "A": 22,
+     "N>2^53": 1
+    },
+    "ii": {
+     "R": 6,
+     "A": 22
+    },
+    "iva": {
+     "R": 11,
+     "A": 34,
+     "N>2^53": 1
+    },
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 7,
+     "A": 27,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.844247102892624,
+   "z_high": 0.0
+  },
+  {
+   "name": "boundary_u_twice",
+   "variant": "u",
+   "kind": "DUP",
+   "desc": "a u equal to a chunk end is gathered by both chunks",
+   "counts": {
+    "i": {},
+    "ii": {
+     "A": 14
+    },
+    "iva": {
+     "R": 2,
+     "A": 30,
+     "N>2^53": 1
+    },
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "A": 18,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {
+     "A": 14,
+     "N>2^53": 1
+    }
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.787400003423948,
+   "z_high": 0.07928807866373956
+  },
+  {
+   "name": "boundary_u_twice",
+   "variant": "cell",
+   "kind": "DUP",
+   "desc": "a u equal to a chunk end is gathered by both chunks",
+   "counts": {
+    "i": {},
+    "ii": {
+     "A": 14
+    },
+    "iva": {
+     "R": 2,
+     "A": 30,
+     "N>2^53": 1
+    },
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "A": 18,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {
+     "A": 14,
+     "N>2^53": 1
+    }
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.091441033009726,
+   "z_high": 0.07928807866373956
+  },
+  {
+   "name": "last_chunk_lost",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "number of chunks rounded down: the tail of the u range is never visited",
+   "counts": {
+    "i": {
+     "R": 24,
+     "A": 14
+    },
+    "ii": {
+     "R": 24,
+     "A": 14
+    },
+    "iva": {
+     "R": 28,
+     "A": 31,
+     "N>2^53": 1
+    },
+    "ivb": {},
+    "ivo": {
+     "R": 69,
+     "A": 66,
+     "N>2^53": 3
+    },
+    "ivc": {
+     "R": 25,
+     "A": 19,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.036552226178401,
+   "z_high": 0.0
+  },
+  {
+   "name": "last_chunk_lost",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "number of chunks rounded down: the tail of the u range is never visited",
+   "counts": {
+    "i": {
+     "R": 24,
+     "A": 14
+    },
+    "ii": {
+     "R": 24,
+     "A": 14
+    },
+    "iva": {
+     "R": 28,
+     "A": 31,
+     "N>2^53": 1
+    },
+    "ivb": {},
+    "ivo": {
+     "R": 69,
+     "A": 66,
+     "N>2^53": 3
+    },
+    "ivc": {
+     "R": 25,
+     "A": 19,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.825712403718256,
+   "z_high": 0.0
+  },
+  {
+   "name": "v_range_top_short",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "v range of a chunk one value short at the top",
+   "counts": {
+    "i": {
+     "A": 15
+    },
+    "ii": {
+     "A": 15
+    },
+    "iva": {},
+    "ivb": {
+     "R": 4,
+     "A": 18
+    },
+    "ivo": {
+     "R": 4,
+     "A": 18
+    },
+    "ivc": {
+     "A": 18
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.580980435789037,
+   "z_high": 0.0
+  },
+  {
+   "name": "v_range_top_short",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "v range of a chunk one value short at the top",
+   "counts": {
+    "i": {
+     "A": 15
+    },
+    "ii": {
+     "A": 15
+    },
+    "iva": {},
+    "ivb": {
+     "R": 4,
+     "A": 18
+    },
+    "ivo": {
+     "R": 4,
+     "A": 18
+    },
+    "ivc": {
+     "A": 18
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.042758292774964,
+   "z_high": 0.0
+  },
+  {
+   "name": "v_range_bottom_excl",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "v gather loses a v exactly equal to the range start",
+   "counts": {
+    "i": {
+     "R": 5,
+     "A": 7,
+     "N>2^53": 1
+    },
+    "ii": {
+     "R": 5,
+     "A": 6
+    },
+    "iva": {},
+    "ivb": {
+     "R": 20,
+     "A": 17,
+     "N>2^53": 1
+    },
+    "ivo": {
+     "R": 12,
+     "A": 4,
+     "N>2^53": 1
+    },
+    "ivc": {
+     "R": 8,
+     "A": 7,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.6019759972325645,
+   "z_high": 0.0
+  },
+  {
+   "name": "v_range_bottom_excl",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "v gather loses a v exactly equal to the range start",
+   "counts": {
+    "i": {
+     "R": 5,
+     "A": 7,
+     "N>2^53": 1
+    },
+    "ii": {
+     "R": 5,
+     "A": 6
+    },
+    "iva": {},
+    "ivb": {
+     "R": 20,
+     "A": 17,
+     "N>2^53": 1
+    },
+    "ivo": {
+     "R": 12,
+     "A": 4,
+     "N>2^53": 1
+    },
+    "ivc": {
+     "R": 8,
+     "A": 7,
+     "N>2^53": 1
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.048884706172662,
+   "z_high": 0.0
+  },
+  {
+   "name": "v_run_short",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "every gathered run of D is one element short",
+   "counts": {
+    "i": {
+     "R": 122,
+     "A": 65,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 120,
+     "A": 63,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "iva": {},
+    "ivb": {
+     "R": 170,
+     "A": 110,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivo": {
+     "R": 170,
+     "A": 110,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivc": {
+     "R": 138,
+     "A": 73,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.181789269851815,
+   "z_high": -0.05742732175913188
+  },
+  {
+   "name": "v_run_short",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "every gathered run of D is one element short",
+   "counts": {
+    "i": {
+     "R": 122,
+     "A": 65,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 120,
+     "A": 63,
+     "BIG": 3,
+     "N>2^53": 2
+    },
+    "iva": {},
+    "ivb": {
+     "R": 170,
+     "A": 110,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivo": {
+     "R": 170,
+     "A": 110,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivc": {
+     "R": 138,
+     "A": 73,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 4.641315620193629,
+   "z_high": -0.05742732175913188
+  },
+  {
+   "name": "unsigned_v_range",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "v range start computed in unsigned arithmetic: a negative start wraps instead of clamping to 0",
+   "counts": {
+    "i": {
+     "R": 75,
+     "A": 18,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ii": {
+     "R": 73,
+     "A": 16,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {
+     "R": 119,
+     "A": 42,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivo": {
+     "R": 119,
+     "A": 42,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivc": {
+     "R": 93,
+     "A": 21,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.648694900399475,
+   "z_high": -0.046116311623679816
+  },
+  {
+   "name": "unsigned_v_range",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "v range start computed in unsigned arithmetic: a negative start wraps instead of clamping to 0",
+   "counts": {
+    "i": {
+     "R": 75,
+     "A": 18,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ii": {
+     "R": 73,
+     "A": 16,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {
+     "R": 119,
+     "A": 42,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivo": {
+     "R": 119,
+     "A": 42,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ivc": {
+     "R": 93,
+     "A": 21,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.159882578656361,
+   "z_high": -0.046116311623679816
+  },
+  {
+   "name": "unsigned_window",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "window lower bound computed in unsigned arithmetic (negative bound wraps to a huge value)",
+   "counts": {
+    "i": {
+     "R": 44,
+     "A": 4,
+     "BIG": 3,
+     "N>2^53": 10
+    },
+    "ii": {
+     "R": 42,
+     "A": 4,
+     "BIG": 3,
+     "N>2^53": 4
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 59,
+     "A": 7,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.894821366444413,
+   "z_high": 0.0
+  },
+  {
+   "name": "unsigned_window",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "window lower bound computed in unsigned arithmetic (negative bound wraps to a huge value)",
+   "counts": {
+    "i": {
+     "R": 71,
+     "A": 13,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "ii": {
+     "R": 71,
+     "A": 13,
+     "BIG": 3,
+     "N>2^53": 4
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {
+     "R": 86,
+     "A": 21,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.514988347704996,
+   "z_high": -0.09759426951865789
+  },
+  {
+   "name": "sort_key_truncated",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "truncated sort key used as if exact (no tie fix-up)",
+   "counts": {
+    "i": {
+     "R": 69,
+     "A": 24,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 67,
+     "A": 22,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 66,
+     "A": 30,
+     "BIG": 3
+    },
+    "ivd": {},
+    "vw": {
+     "R": 60,
+     "A": 17,
+     "BIG": 3
+    },
+    "vs": {},
+    "vr": {},
+    "vo": {
+     "R": 101,
+     "A": 51,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.731666333140555,
+   "z_high": -0.02214160089628791
+  },
+  {
+   "name": "sort_key_truncated",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "truncated sort key used as if exact (no tie fix-up)",
+   "counts": {
+    "i": {
+     "R": 29,
+     "A": 7,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 29,
+     "A": 7,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 66,
+     "A": 30,
+     "BIG": 3
+    },
+    "ivd": {
+     "R": 54,
+     "A": 22,
+     "BIG": 2
+    },
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {
+     "R": 101,
+     "A": 51,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.246190248546248,
+   "z_high": -0.07934008974612312
+  },
+  {
+   "name": "sort_ties_pairs_only",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "duplicate truncated keys: only runs of exactly two are fixed up",
+   "counts": {
+    "i": {
+     "R": 67,
+     "A": 22,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 64,
+     "A": 21,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 68,
+     "A": 28,
+     "BIG": 3
+    },
+    "ivd": {},
+    "vw": {
+     "R": 57,
+     "A": 16,
+     "BIG": 3
+    },
+    "vs": {},
+    "vr": {},
+    "vo": {
+     "R": 94,
+     "A": 44,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.774348594519968,
+   "z_high": -0.02214160089628791
+  },
+  {
+   "name": "sort_ties_pairs_only",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "duplicate truncated keys: only runs of exactly two are fixed up",
+   "counts": {
+    "i": {
+     "R": 29,
+     "A": 6,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 29,
+     "A": 6,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {
+     "R": 68,
+     "A": 28,
+     "BIG": 3
+    },
+    "ivd": {
+     "R": 51,
+     "A": 20,
+     "BIG": 2
+    },
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {
+     "R": 94,
+     "A": 44,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.217501856213146,
+   "z_high": -0.07934008974612312
+  },
+  {
+   "name": "stale_pad_bits",
+   "variant": "u",
+   "kind": "DUP",
+   "desc": "rows zero-padded only to a 64-bit word although cells are wider: stale bits beyond the block end",
+   "counts": {
+    "i": {},
+    "ii": {},
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {
+     "R": 12,
+     "A": 2,
+     "BIG": 1
+    },
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.643939393939398,
+   "z_high": 0.0
+  },
+  {
+   "name": "stale_pad_bits",
+   "variant": "cell",
+   "kind": "DUP",
+   "desc": "rows zero-padded only to a 64-bit word although cells are wider: stale bits beyond the block end",
+   "counts": {
+    "i": {},
+    "ii": {
+     "R": 4,
+     "A": 1,
+     "BIG": 1
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {
+     "R": 11,
+     "A": 2,
+     "BIG": 1
+    },
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {
+     "R": 12,
+     "A": 2,
+     "BIG": 1
+    },
+    "dup": {
+     "R": 4,
+     "A": 1,
+     "BIG": 1
+    }
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.071800582585212,
+   "z_high": 0.03965932525467791
+  },
+  {
+   "name": "stale_vmax",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "last partial cell takes vmax from a stale slot beyond the block end",
+   "counts": {
+    "i": {
+     "R": 119,
+     "A": 72,
+     "BIG": 3,
+     "N>2^53": 8
+    },
+    "ii": {
+     "R": 118,
+     "A": 71,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {
+     "R": 146,
+     "A": 103,
+     "BIG": 3,
+     "N>2^53": 11
+    },
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 0.11883323992946739,
+   "z_high": 0.0
+  },
+  {
+   "name": "cell_range_hi",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "cell u-range upper bound uses vmax instead of vmin",
+   "counts": {
+    "i": {
+     "R": 101,
+     "A": 44,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "ii": {
+     "R": 101,
+     "A": 43,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {
+     "R": 124,
+     "A": 79,
+     "BIG": 3,
+     "N>2^53": 1
+    },
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.07316330342438,
+   "z_high": -0.05519714308485051
+  },
+  {
+   "name": "cell_range_lo",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "cell u-range lower bound uses vmin instead of vmax",
+   "counts": {
+    "i": {
+     "R": 100,
+     "A": 41,
+     "BIG": 3
+    },
+    "ii": {
+     "R": 99,
+     "A": 41,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {
+     "R": 127,
+     "A": 77,
+     "BIG": 3
+    },
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 2.7843207745488954,
+   "z_high": -0.11035265283416963
+  },
+  {
+   "name": "last_partial_cell",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "cell loop stops before the last partial cell",
+   "counts": {
+    "i": {
+     "R": 127,
+     "A": 74,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "ii": {
+     "R": 126,
+     "A": 73,
+     "BIG": 3,
+     "N>2^53": 5
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {
+     "R": 153,
+     "A": 97,
+     "BIG": 3,
+     "N>2^53": 12
+    },
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 0.48958333333333354,
+   "z_high": 0.0
+  },
+  {
+   "name": "cellk_exact_bounds",
+   "variant": "cellk",
+   "kind": "DROP",
+   "desc": "cell-major on truncated-key order takes v[first], v[last] of the cell as its min/max",
+   "counts": {
+    "i": {
+     "R": 5,
+     "A": 1,
+     "BIG": 2
+    },
+    "ii": {
+     "R": 5,
+     "A": 1,
+     "BIG": 2
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.4540257653375726,
+   "z_high": 0.0
+  },
+  {
+   "name": "cellk_key_floor",
+   "variant": "cellk",
+   "kind": "DROP",
+   "desc": "cell-major on truncated-key order: upper v bound of the cell is the key floor (bucket width forgotten)",
+   "counts": {
+    "i": {
+     "R": 42,
+     "A": 18,
+     "BIG": 3,
+     "N>2^53": 4
+    },
+    "ii": {
+     "R": 40,
+     "A": 17,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.993223913435106,
+   "z_high": -0.03922514968772118
+  },
+  {
+   "name": "list_D_short",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "list D built one element short (its largest lift is missing)",
+   "counts": {
+    "i": {
+     "R": 86,
+     "A": 29,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ii": {
+     "R": 85,
+     "A": 28,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 119,
+     "A": 82,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ivo": {
+     "R": 119,
+     "A": 82,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ivc": {
+     "R": 99,
+     "A": 34,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.263048499163357,
+   "z_high": -0.04648852356597294
+  },
+  {
+   "name": "list_D_short",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "list D built one element short (its largest lift is missing)",
+   "counts": {
+    "i": {
+     "R": 86,
+     "A": 29,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ii": {
+     "R": 85,
+     "A": 28,
+     "BIG": 3
+    },
+    "iva": {},
+    "ivb": {
+     "R": 119,
+     "A": 82,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ivo": {
+     "R": 119,
+     "A": 82,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ivc": {
+     "R": 99,
+     "A": 34,
+     "BIG": 3,
+     "N>2^53": 6
+    },
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.430249304442338,
+   "z_high": -0.04648852356597294
+  },
+  {
+   "name": "rest_ring_skipped",
+   "variant": "u",
+   "kind": "FALSE",
+   "desc": "first sequential (remaining) ring never tested",
+   "counts": {
+    "i": {
+     "R": 59,
+     "A": 11,
+     "BIG": 2,
+     "N>2^53": 2
+    },
+    "ii": {
+     "R": 58,
+     "A": 11,
+     "BIG": 2
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.643939393939398,
+   "z_high": 2.2568404993766755
+  },
+  {
+   "name": "rest_ring_skipped",
+   "variant": "cell",
+   "kind": "FALSE",
+   "desc": "first sequential (remaining) ring never tested",
+   "counts": {
+    "i": {
+     "R": 59,
+     "A": 11,
+     "BIG": 2,
+     "N>2^53": 2
+    },
+    "ii": {
+     "R": 58,
+     "A": 11,
+     "BIG": 2
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 5.700211712280857,
+   "z_high": 2.2568404993766755
+  },
+  {
+   "name": "tail_64bit",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "remaining rings reduce only the low 64 bits of N",
+   "counts": {
+    "i": {
+     "N>2^53": 2
+    },
+    "ii": {},
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.643939393939398,
+   "z_high": 0.0
+  },
+  {
+   "name": "tail_64bit",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "remaining rings reduce only the low 64 bits of N",
+   "counts": {
+    "i": {
+     "N>2^53": 2
+    },
+    "ii": {},
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.071800582585212,
+   "z_high": 0.0
+  },
+  {
+   "name": "float_square_test",
+   "variant": "u",
+   "kind": "DROP",
+   "desc": "square test in floating point: sqrt(N) == floor(sqrt(N))",
+   "counts": {
+    "i": {
+     "N>2^53": 12
+    },
+    "ii": {
+     "N>2^53": 12
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 7.643939393939398,
+   "z_high": 0.0
+  },
+  {
+   "name": "float_square_test",
+   "variant": "cell",
+   "kind": "DROP",
+   "desc": "square test in floating point: sqrt(N) == floor(sqrt(N))",
+   "counts": {
+    "i": {
+     "N>2^53": 12
+    },
+    "ii": {
+     "N>2^53": 12
+    },
+    "iva": {},
+    "ivb": {},
+    "ivo": {},
+    "ivc": {},
+    "ivd": {},
+    "vw": {},
+    "vs": {},
+    "vr": {},
+    "vo": {},
+    "vm": {},
+    "vx": {},
+    "vp": {},
+    "dup": {}
+   },
+   "exc": 0,
+   "iii": false,
+   "z_low": 6.071800582585212,
+   "z_high": 0.0
+  }
+ ],
+ "seconds": 107.71062350273132
+}

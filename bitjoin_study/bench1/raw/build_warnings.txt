@@ -1,0 +1,3 @@
+/home/user/pseudosquare/bench1/bench.c: Assembler messages:
+/home/user/pseudosquare/bench1/bench.c:244: Warning: .space repeat count is zero, ignored
+/home/user/pseudosquare/bench1/bench.c:246: Warning: .space repeat count is zero, ignored

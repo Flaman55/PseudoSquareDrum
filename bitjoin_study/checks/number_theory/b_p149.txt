@@ -1,0 +1,1 @@
+P 149 delta 1.6097026238e-12 X 24849310305999 W 25878772920 wheelprimes 9 classes 1995840 KB 963 nw 16 nonsq 0 squares 553735 expected_squares 553735 SQ_OK time 0.16

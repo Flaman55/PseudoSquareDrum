@@ -1,0 +1,87 @@
+battery: {'R': 170, 'A': 110, 'BIG': 3, 'N>2^53': 12}  (built in 3.4 s)
+baseline u    : flags={} exceptions=0  z_low_min=+7.64 z_high_max=+0.00
+baseline cell : flags={} exceptions=0  z_low_min=+6.07 z_high_max=+0.00
+baseline cellk: flags={} exceptions=0  z_low_min=+6.59 z_high_max=+0.00
+
+mutant                var  class | (i) set       | (ii) squares  | (iii) | (iv) conserv. which | (v) asserts   which  | dup     | exc
+-------------------------------------------------------------------------------------------------------------------------------------
+drop_j_first          u    DROP  | R53 A8 B3     | R52 A6 B3     | -     | R129 A41 B3 N8 boc   | -             -      | -       | - 
+drop_j_first          cell DROP  | R53 A8 B3     | R52 A6 B3     | -     | R129 A41 B3 N8 boc   | -             -      | -       | - 
+drop_j_last           u    DROP  | R51 A18 B3    | R51 A18 B3    | -     | R107 A74 B3 N1 boc   | -             -      | -       | - 
+drop_j_last           cell DROP  | R51 A18 B3    | R51 A18 B3    | -     | R107 A74 B3 N1 boc   | -             -      | -       | - 
+two_j_per_chunk       u    DROP  | R80 A16 B3 N10 | R80 A15 B3 N3 | -     | R135 A48 B3 N12 boc   | -             -      | -       | - 
+two_j_per_chunk       cell DROP  | R80 A16 B3 N10 | R80 A15 B3 N3 | -     | R135 A48 B3 N12 boc   | -             -      | -       | - 
+j0_first_chunk_only   u    DROP  | R26 A3 B3     | R24 A2 B3     | -     | R69 A14 B3 N3 boc   | -             -      | -       | - 
+j0_first_chunk_only   cell DROP  | R26 A3 B3     | R24 A2 B3     | -     | R69 A14 B3 N3 boc   | -             -      | -       | - 
+no_jM_shift           u    DROP  | R128 A61 B3 N12 | R125 A58 B3 N5 | -     | -             -     | R113 A34 B3 N10 r      | -       | - 
+no_jM_shift           cell DROP  | R128 A61 B3 N12 | R125 A58 B3 N5 | -     | -             -     | R113 A34 B3 N10 r      | -       | - 
+jM_sign               u    DROP  | R123 A62 B3 N12 | R122 A61 B3 N3 | -     | -             -     | R111 A35 B3 N9 r      | -       | - 
+jM_sign               cell DROP  | R123 A62 B3 N12 | R122 A61 B3 N3 | -     | -             -     | R111 A35 B3 N9 r      | -       | - 
+j_rows_swapped        u    DROP  | R111 A55 B3 N12 | R110 A53 B3 N4 | -     | -             -     | R99 A27 B3 N11 r      | -       | - 
+j_rows_swapped        cell DROP  | R111 A55 B3 N12 | R110 A53 B3 N4 | -     | -             -     | R99 A27 B3 N11 r      | -       | - 
+seg_index_as_j        u    DROP  | R84 A48 B3 N11 | R83 A47 B3 N4 | -     | -             -     | R82 A29 B3 N11 r      | -       | - 
+seg_index_as_j        cell DROP  | R84 A48 B3 N11 | R83 A47 B3 N4 | -     | -             -     | R82 A29 B3 N11 r      | -       | - 
+win_hi_minus1         u    DROP  | A36           | A35           | -     | A41           c     | -             -      | -       | - 
+win_lo_strict         u    DROP  | R3 A24        | R3 A23        | -     | R4 A27 N1     c     | -             -      | -       | - 
+win_hi_incl           u    FALSE | A14 N1        | A12           | -     | A15 N2        c     | A14 N1        w      | -       | - 
+empty_window_break    u    DROP  | R73 A34 B3    | R69 A34 B3    | -     | R85 A39 B3 N1 c     | -             -      | -       | - 
+cell_win_lo_strict    cell DROP  | R3 A24        | R3 A23        | -     | -             -     | -             -      | -       | - 
+cell_no_window_check  cell FALSE | R118 A73 B3 N1 | R118 A73 B3   | YES   | -             -     | -             -      | -       | -    z_low_min=+6.3 z_high_max=+59.1
+mask_last_word        u    DROP  | R21 A3 B3     | R21 A3 B3     | -     | -             -     | R23 A3 B3     m      | -       | - 
+mask_first_word       u    DROP  | R125 A75 B3 N11 | R123 A74 B3 N2 | -     | -             -     | R138 A83 B3 N12 m      | -       | - 
+first_bit_only        u    DROP  | R94 A26 B3 N6 | R93 A26 B3 N3 | -     | -             -     | R94 A27 B3 N6 x      | -       | - 
+first_bit_only        cell DROP  | R100 A39 B3 N6 | R99 A39 B3 N3 | -     | -             -     | R121 A74 B3 N6 x      | -       | - 
+zero_is_square        u    FALSE | R114 A31 B3 N10 | R112 A30 B3 N2 | YES   | -             -     | R162 A109 B3 N12 p      | -       | -    z_low_min=+11.6 z_high_max=+41.5
+zero_is_square        cell FALSE | R114 A31 B3 N10 | R112 A30 B3 N2 | YES   | -             -     | R162 A109 B3 N12 p      | -       | -    z_low_min=+13.3 z_high_max=+38.3
+rot_direction         u    DROP  | R121 A61 B3 N9 | R120 A61 B3 N5 | -     | -             -     | R96 A29 B3 N9 r      | -       | - 
+rot_direction         cell DROP  | R121 A61 B3 N9 | R120 A61 B3 N5 | -     | -             -     | R96 A29 B3 N9 r      | -       | - 
+rows_sign_flipped     u    DROP  | R111 A57 B3 N12 | R109 A57 B3 N5 | YES   | -             -     | R86 A21 B3 N11 r      | -       | -    z_low_min=-9.0 z_high_max=+0.0
+rows_sign_flipped     cell DROP  | R111 A57 B3 N12 | R109 A57 B3 N5 | YES   | -             -     | R86 A21 B3 N11 r      | -       | -    z_low_min=-5.9 z_high_max=+0.0
+field_overflow        u    DROP  | R38 A10 B3    | R37 A10 B3    | -     | -             -     | R26 B3        r      | -       | - 
+field_overflow        cell DROP  | R38 A10 B3    | R37 A10 B3    | -     | -             -     | R26 B3        r      | -       | - 
+row_ext_short         u    DROP  | R83 A32 B3 N2 | R82 A32 B3 N1 | YES   | -             -     | R40 A4 B3     r      | -       | -    z_low_min=-93.8 z_high_max=-0.1
+row_ext_short         cell DROP  | R83 A32 B3 N2 | R82 A32 B3 N1 | YES   | -             -     | R40 A4 B3     r      | -       | -    z_low_min=-111.3 z_high_max=-0.1
+bp_ring_skipped       u    FALSE | R110 A29 B3 N11 | R104 A28 B3 N2 | -     | -             -     | R115 A36 B3 N11 r      | -       | - 
+bp_ring_skipped       cell FALSE | R110 A29 B3 N11 | R104 A28 B3 N2 | -     | -             -     | R115 A36 B3 N11 r      | -       | - 
+row_tail_not_flushed  u    DROP  | R78 A38 B3    | R76 A38 B3    | YES   | -             -     | R111 A78 B3 N1 p      | -       | -    z_low_min=-54.5 z_high_max=-0.1
+row_tail_not_flushed  cell DROP  | R78 A38 B3    | R76 A38 B3    | YES   | -             -     | R111 A78 B3 N1 p      | -       | -    z_low_min=-78.1 z_high_max=-0.1
+chunk_boundary_u      u    DROP  | R6 A22 N1     | R6 A22        | -     | R11 A34 N1    ac    | -             -      | -       | - 
+chunk_boundary_u      cell DROP  | R6 A22 N1     | R6 A22        | -     | R11 A34 N1    ac    | -             -      | -       | - 
+boundary_u_twice      u    DUP   | -             | A14           | -     | R2 A30 N1     ac    | -             -      | A14 N1  | - 
+boundary_u_twice      cell DUP   | -             | A14           | -     | R2 A30 N1     ac    | -             -      | A14 N1  | - 
+last_chunk_lost       u    DROP  | R24 A14       | R24 A14       | -     | R69 A66 N3    aoc   | -             -      | -       | - 
+last_chunk_lost       cell DROP  | R24 A14       | R24 A14       | -     | R69 A66 N3    aoc   | -             -      | -       | - 
+v_range_top_short     u    DROP  | A15           | A15           | -     | R4 A18        boc   | -             -      | -       | - 
+v_range_top_short     cell DROP  | A15           | A15           | -     | R4 A18        boc   | -             -      | -       | - 
+v_range_bottom_excl   u    DROP  | R5 A7 N1      | R5 A6         | -     | R20 A17 N1    boc   | -             -      | -       | - 
+v_range_bottom_excl   cell DROP  | R5 A7 N1      | R5 A6         | -     | R20 A17 N1    boc   | -             -      | -       | - 
+v_run_short           u    DROP  | R122 A65 B3 N12 | R120 A63 B3 N2 | -     | R170 A110 B3 N12 boc   | -             -      | -       | - 
+v_run_short           cell DROP  | R122 A65 B3 N12 | R120 A63 B3 N2 | -     | R170 A110 B3 N12 boc   | -             -      | -       | - 
+unsigned_v_range      u    DROP  | R75 A18 B3 N11 | R73 A16 B3 N5 | -     | R119 A42 B3 N12 boc   | -             -      | -       | - 
+unsigned_v_range      cell DROP  | R75 A18 B3 N11 | R73 A16 B3 N5 | -     | R119 A42 B3 N12 boc   | -             -      | -       | - 
+unsigned_window       u    DROP  | R44 A4 B3 N10 | R42 A4 B3 N4  | -     | R59 A7 B3 N11 c     | -             -      | -       | - 
+unsigned_window       cell DROP  | R71 A13 B3 N11 | R71 A13 B3 N4 | -     | R86 A21 B3 N12 d     | -             -      | -       | - 
+sort_key_truncated    u    DROP  | R69 A24 B3    | R67 A22 B3    | -     | R66 A30 B3    c     | R101 A51 B3 N1 wo     | -       | - 
+sort_key_truncated    cell DROP  | R29 A7 B3     | R29 A7 B3     | -     | R66 A30 B3    cd    | R101 A51 B3 N1 o      | -       | - 
+sort_ties_pairs_only  u    DROP  | R67 A22 B3    | R64 A21 B3    | -     | R68 A28 B3    c     | R94 A44 B3 N1 wo     | -       | - 
+sort_ties_pairs_only  cell DROP  | R29 A6 B3     | R29 A6 B3     | -     | R68 A28 B3    cd    | R94 A44 B3 N1 o      | -       | - 
+stale_pad_bits        u    DUP   | -             | -             | -     | -             -     | R12 A2 B1     p      | -       | - 
+stale_pad_bits        cell DUP   | -             | R4 A1 B1      | -     | -             -     | R12 A2 B1     sp     | R4 A1 B1 | - 
+stale_vmax            cell DROP  | R119 A72 B3 N8 | R118 A71 B3   | -     | R146 A103 B3 N11 d     | -             -      | -       | - 
+cell_range_hi         cell DROP  | R101 A44 B3 N1 | R101 A43 B3   | -     | R124 A79 B3 N1 d     | -             -      | -       | - 
+cell_range_lo         cell DROP  | R100 A41 B3   | R99 A41 B3    | -     | R127 A77 B3   d     | -             -      | -       | - 
+last_partial_cell     cell DROP  | R127 A74 B3 N12 | R126 A73 B3 N5 | -     | R153 A97 B3 N12 d     | -             -      | -       | - 
+cellk_exact_bounds    cellk DROP  | R5 A1 B2      | R5 A1 B2      | -     | -             -     | -             -      | -       | - 
+cellk_key_floor       cellk DROP  | R42 A18 B3 N4 | R40 A17 B3    | -     | -             -     | -             -      | -       | - 
+list_D_short          u    DROP  | R86 A29 B3 N6 | R85 A28 B3    | -     | R119 A82 B3 N6 boc   | -             -      | -       | - 
+list_D_short          cell DROP  | R86 A29 B3 N6 | R85 A28 B3    | -     | R119 A82 B3 N6 boc   | -             -      | -       | - 
+rest_ring_skipped     u    FALSE | R59 A11 B2 N2 | R58 A11 B2    | -     | -             -     | -             -      | -       | - 
+rest_ring_skipped     cell FALSE | R59 A11 B2 N2 | R58 A11 B2    | -     | -             -     | -             -      | -       | - 
+tail_64bit            u    DROP  | N2            | -             | -     | -             -     | -             -      | -       | - 
+tail_64bit            cell DROP  | N2            | -             | -     | -             -     | -             -      | -       | - 
+float_square_test     u    DROP  | N12           | N12           | -     | -             -     | -             -      | -       | - 
+float_square_test     cell DROP  | N12           | N12           | -     | -             -     | -             -      | -       | - 
+
+legend: Rn/An/Bn/Nn = number of battery cases of group R/A/BIG/N>2^53 in which the check flags; sizes {'R': 170, 'A': 110, 'BIG': 3, 'N>2^53': 12}; (iii) is one aggregated z-band test over the whole battery (|z| > 5)
+not detected by anything (incl. dup): []
+total 107.7 s

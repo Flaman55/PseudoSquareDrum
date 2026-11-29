@@ -1,0 +1,10 @@
+build line: gcc -O3 -mavx2 -mbmi -mbmi2 -mpopcnt -mlzcnt -mtune=znver3 -o bench bench.c
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+instructions touching zmm or mask registers in the binary: 0
+EVEX-only mnemonics or registers 16-31: 0
+model name	: Intel(R) Xeon(R) Processor @ 2.30GHz
+CPU(s):                                  4
+Model:                                   173
+Thread(s) per core:                      1
+L1d cache:                               192 KiB (4 instances)
+L2 cache:                                8 MiB (4 instances)

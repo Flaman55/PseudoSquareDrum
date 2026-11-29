@@ -1,0 +1,15 @@
+bitjoin_study/checks/number_theory/rp
+versions/drum4
+versions/drum5
+versions/drum6
+versions/drum7
+versions/drum8
+versions/drum9
+versions/drum9_ref
+versions/drum10
+versions/drum11
+measurements/drum9_ref
+measurements/drum10
+measurements/drum11
+*.ckpt
+*.ckpt.tmp

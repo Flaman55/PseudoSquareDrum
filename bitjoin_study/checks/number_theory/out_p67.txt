@@ -1,0 +1,2 @@
+P 67 delta 1.2361847069e-07 X 323576240 W 2042040 wheelprimes 6 classes 1440 KB 161 nw 3 nonsq 1 squares 2272 expected_squares 2272 SQ_OK time 0.00
+SOL 67 175244281 21.663430

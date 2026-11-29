@@ -1,0 +1,14 @@
+# core clock (imul chain, 3 cyc each): 3.360 GHz ; TSC 2.100 GHz ; n_u=1048576 n_v=524288 K=2^40 reps=3 seed=20261116
+# columns: kernel w nB k | ns/pair cyc/pair ratio_to_K0 | build% surv% overhang% | hotKB | spread(max/min) | visits/u-cell cyc/visit | check
+# w=500 Wk=1048576000 pairs=524070670 (mean window 499.8) ref survivors: k8 1901944 k10 467985 k12 115138 k14 28687 ; scalar ref pass 1.767 ns/pair
+K0_scalar                500     0  8 |   1.6540   5.5573     1.00 |   0.0   0.0   0.0 |    41.6 | 1.073 | - - | OK (u stride 1)
+K0plus_scalar_to14       500     0 14 |   1.6691   5.6080     0.99 |   0.0   0.0   0.0 |     0.0 | 1.163 | - - | ref (u stride 1)
+k3_256_14                500   256 14 |   0.0701   0.2355    23.59 |  40.5  13.3  33.8 |    55.8 | 1.053 | 1509 23.76 | and 18.44 and+surv 21.16 bld/entry-ring 6.81 | OK 
+k3q_256_14               500   256 14 |   0.0650   0.2185    25.43 |  36.3   5.4  33.8 |    55.8 | 1.137 | 1509 23.58 | and 18.50 and+surv 21.19 bld/entry-ring 5.67 | OK queue
+k3qi_256_14              500   256 14 |   0.0604   0.2030    27.38 |  37.6   8.9  33.8 |    55.8 | 1.076 | 1509 21.49 | and 17.01 and+surv 19.31 bld/entry-ring 5.44 | OK queue idx32
+k3qp_256_14              500   256 14 |   0.0805   0.2704    20.55 |  29.5   3.7  33.8 |    55.8 | 1.008 | 1509 32.33 | and 27.83 and+surv 30.31 bld/entry-ring 5.70 | OK queue rowprefetch4
+k3z_256_14               500   256 14 |   0.0745   0.2504    22.19 |  32.4   4.7  33.8 |    55.8 | 1.010 | 1509 28.69 | and 24.17 and+surv 26.71 bld/entry-ring 5.80 | OK zero-test after 10
+k3z_256_14b              500   256 14 |   0.0671   0.2256    24.64 |  36.3   6.5  33.8 |    55.8 | 1.017 | 1509 24.38 | and 19.79 and+surv 21.91 bld/entry-ring 5.84 | OK zero-test after 12
+k3qb2_256_14             500   256 14 |   0.0682   0.2292    24.24 |  38.9   7.3  33.8 |    55.8 | 1.031 | 1509 23.74 | and 18.63 and+surv 21.31 bld/entry-ring 6.37 | OK queue builderB2
+k3g2_256_14              500   256 14 |   0.0691   0.2321    23.95 |  39.1   8.0  33.8 |    55.8 | 1.098 | 1509 23.98 | and 19.65 and+surv 25.12 bld/entry-ring 6.47 | OK staged 8|6
+k3g3_256_14              500   256 14 |   0.0717   0.2410    23.06 |  33.7   8.4  33.8 |    55.8 | 1.012 | 1509 27.07 | and 20.99 and+surv 25.15 bld/entry-ring 5.81 | OK staged 6|4|4

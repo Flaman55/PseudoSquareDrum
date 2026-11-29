@@ -1,0 +1,188 @@
+
+====================================================================================================
+0. Known values: sanity checks of the definition
+====================================================================================================
+L_367 (Sorenson 2010, Table 1)                   N=3655334429477057460046489  N mod 8=1  square=False  first odd prime where (N/q)!=+1: 373
+L_373 (Sorenson 2010, Table 1)                   N=4235025223080597503519329  N mod 8=1  square=False  first odd prime where (N/q)!=+1: 379
+N0 (candidate published on GitHub, unreviewed)   N=12299505549823064272744801  N mod 8=1  square=False  first odd prime where (N/q)!=+1: 397
+window [LO,HI) = [1e25, 1.23e25), W = 2.300e+24;  N0 - LO = 2.2995e+24  (N0 lies 4.945e+20 below HI)
+
+====================================================================================================
+1. Drum modulus M_p, allowed classes C_p, expected drum matches P = C_p*W/M_p
+====================================================================================================
+   p          M_p          C_p  density C/M      P=C*W/M  bits(M)
+  53   1.3036e+20   1.3534e+14   1.0383e-06   2.3880e+18       67
+  59   7.6910e+21   3.9250e+15   5.1033e-07   1.1738e+18       73
+  61   4.6915e+23   1.1775e+17   2.5098e-07   5.7726e+17       79
+  67   3.1433e+25   3.8857e+18   1.2362e-07   2.8432e+17       85
+  71   2.2318e+27   1.3600e+20   6.0939e-08   1.4016e+17       91
+  73   1.6292e+29   4.8960e+21   3.0052e-08   6.9119e+16       98
+  79   1.2871e+31   1.9095e+23   1.4836e-08   3.4122e+16      104
+  83   1.0683e+33   7.8287e+24   7.3285e-09   1.6856e+16      110
+  89   9.5075e+34   3.4446e+26   3.6231e-09   8.3331e+15      117
+  97   9.2223e+36   1.6534e+28   1.7929e-09   4.1236e+15      123
+ 101   9.3145e+38   8.2672e+29   8.8756e-10   2.0414e+15      130
+ 103   9.5939e+40   4.2162e+31   4.3947e-10   1.0108e+15      137
+ 107   1.0266e+43   2.2346e+33   2.1768e-10   5.0067e+14      143
+ 109   1.1189e+45   1.2067e+35   1.0784e-10   2.4804e+14      150
+ 113   1.2644e+47   6.7575e+36   5.3444e-11   1.2292e+14      157
+
+exact M_89 = 95074967585382203082602150405433240
+exact C_89 = 344464791848930021068800000
+NOTE: the brief says 'M ~ 1.6e35'; the exact value is 9.507e34.  1.6e35 does not correspond to any
+      prefix drum; the class count 3.44e26 and the '~1e16 pairs' in the brief agree with 9.507e34
+      (P = 8.333e+15).
+
+====================================================================================================
+2. Current drum (<= 89): expected pairs surviving after each funnel ring
+====================================================================================================
+ ring    q    survivors         1 in
+    1   97   4.1236e+15   2.0208e+00
+    2  101   2.0414e+15   4.0821e+00
+    3  103   1.0108e+15   8.2442e+00
+    4  107   5.0067e+14   1.6644e+01
+    5  109   2.4804e+14   3.3596e+01
+    6  113   1.2292e+14   6.7792e+01
+    7  127   6.0977e+13   1.3666e+02
+    8  131   3.0256e+13   2.7542e+02
+    9  137   1.5017e+13   5.5490e+02
+   10  139   7.4547e+12   1.1178e+03
+   11  149   3.7023e+12   2.2508e+03
+   12  151   1.8389e+12   4.5316e+03
+   13  157   9.1359e+11   9.1212e+03
+   14  163   4.5399e+11   1.8355e+04
+   15  167   2.2564e+11   3.6931e+04
+   16  173   1.1217e+11   7.4292e+04
+   17  179   5.5770e+10   1.4942e+05
+   18  181   2.7731e+10   3.0050e+05
+   19  191   1.3793e+10   6.0416e+05
+   20  193   6.8607e+09   1.2146e+06
+   21  197   3.4129e+09   2.4416e+06
+   22  199   1.6979e+09   4.9079e+06
+   23  211   8.4492e+08   9.8625e+06
+   24  223   4.2057e+08   1.9814e+07
+   32  263   1.5893e+06   5.2433e+09
+   40  311   6.0365e+03   1.3805e+12
+   48  359   2.3027e+01   3.6189e+14
+   51  379   2.8553e+00   2.9185e+15
+funnel rings: 51;  non-square survivors of the whole funnel predicted by naive density: 2.855
+
+====================================================================================================
+3. Perfect squares that pass every test
+====================================================================================================
+n ranges over [3162277660169, 3507135583351) : 344857923182 integers
+fraction odd and coprime to all odd primes <= 379 : 0.093799
+estimated count of always-passing squares in the window : 3.2347e+10
+exact count: see count_squares.c in this directory (segmented sieve), result in squares_exact.txt
+squares (3.235e+10) outnumber non-square survivors after funnel ring 18 (q=181): 2.773e+10 non-squares left
+
+====================================================================================================
+4. Naive density heuristic (see the report: it over-predicts near the first solution)
+====================================================================================================
+p=367: density 4.9922e-24, mean gap 2.0031e+23, naive expected non-square solutions in window 11.482, below 1e25: 49.92
+p=373: density 2.4894e-24, mean gap 4.0170e+23, naive expected non-square solutions in window 5.726, below 1e25: 24.89
+p=379: density 1.2414e-24, mean gap 8.0553e+23, naive expected non-square solutions in window 2.855, below 1e25: 12.41
+p=383: density 6.1909e-25, mean gap 1.6153e+24, naive expected non-square solutions in window 1.424, below 1e25: 6.19
+p=389: density 3.0875e-25, mean gap 3.2389e+24, naive expected non-square solutions in window 0.710, below 1e25: 3.09
+known first solutions measured in mean gaps (X*density at the first non-square solution):
+   L_367                     18.25 mean gaps
+   L_373                     10.54 mean gaps
+   N0 as a p=379 solution    15.27 mean gaps
+
+====================================================================================================
+5. Parametric cost model  T = alpha*P + c_s*P*pass(k) + beta*(n_u + 2 n_v)  [cycles]
+====================================================================================================
+Sanity check of scenario (a) against the user's profile:
+  user: ~1e16 pairs * 6 cycles = 83% of the run -> total 7.23e+16 cycles = 13.0 days at 6.45e+10 cycles/s
+  gather+sort = 17% -> 1.23e+16 cycles over n_u + 2 n_v = 5.514e+13 elements = 223 cycles per element (beta)
+  with the exact P = 8.333e+15: join share would be 5.00e+16 cycles
+
+scenario                 alpha  beta   k | best drum       n_u       n_v   pairs/u   pairs/v         P    cycles    days | keep <=89, current split: cycles   days
+a today (user profile)    6.00   220   0 |      <=89  2.62e+13  1.31e+13     317.5     635.0  8.33e+15  6.15e+16   11.04 |                         6.21e+16  11.15
+b                         1.00   220   8 |      <=83  3.96e+12  1.98e+12    4258.3    8522.3  1.69e+16  2.04e+16    3.67 |                         2.14e+16   3.83
+c                         0.45   220   8 |      <=83  3.96e+12  1.98e+12    4258.3    8522.3  1.69e+16  1.12e+16    2.00 |                         1.68e+16   3.01
+d                         0.20   220  10 |      <=83  3.96e+12  1.98e+12    4258.3    8522.3  1.69e+16  5.56e+15    1.00 |                         1.40e+16   2.52
+e                         0.10   150  12 |      <=83  3.96e+12  1.98e+12    4258.3    8522.3  1.69e+16  2.98e+15    0.54 |                         9.16e+15   1.64
+f                         0.06   100  12 |      <=83  3.96e+12  1.98e+12    4258.3    8522.3  1.69e+16  1.91e+15    0.34 |                         6.07e+15   1.09
+g                         0.03    60  14 |      <=83  3.96e+12  1.98e+12    4258.3    8522.3  1.69e+16  1.01e+15    0.18 |                         3.57e+15   0.64
+
+All prefix drums for scenarios (e) and (f)  [cycles, days]:
+  scenario e: alpha=0.1 beta=150.0 k=12
+    drum <= 61: P=5.77e+17 n_u=4.85e+08 n_v=2.43e+08 pairs/u=1189388397.9 pair part=5.77e+16 element part=1.46e+11 total=6.14e+16 =  11.02 d
+    drum <= 67: P=2.84e+17 n_u=2.79e+09 n_v=1.39e+09 pairs/u=101955665.1 pair part=2.84e+16 element part=8.36e+11 total=3.03e+16 =   5.43 d
+    drum <= 71: P=1.40e+17 n_u=1.65e+10 n_v=8.25e+09 pairs/u=8499644.7 pair part=1.40e+16 element part=4.95e+12 total=1.49e+16 =   2.68 d
+    drum <= 73: P=6.91e+16 n_u=9.89e+10 n_v=4.95e+10 pairs/u= 698600.9 pair part=6.91e+15 element part=2.97e+13 total=7.39e+15 =   1.33 d
+    drum <= 79: P=3.41e+16 n_u=6.18e+11 n_v=3.09e+11 pairs/u=  55207.9 pair part=3.41e+15 element part=1.85e+14 total=3.82e+15 =   0.69 d
+    drum <= 83: P=1.69e+16 n_u=3.96e+12 n_v=1.98e+12 pairs/u=   4258.3 pair part=1.69e+15 element part=1.19e+15 total=2.98e+15 =   0.54 d
+    drum <= 89: P=8.33e+15 n_u=2.62e+13 n_v=1.31e+13 pairs/u=    317.5 pair part=8.33e+14 element part=7.87e+15 total=8.76e+15 =   1.57 d
+    drum <= 97: P=4.12e+15 n_u=1.82e+14 n_v=9.09e+13 pairs/u=     22.7 pair part=4.12e+14 element part=5.46e+16 total=5.50e+16 =   9.87 d
+    drum <=101: P=2.04e+15 n_u=1.29e+15 n_v=6.43e+14 pairs/u=      1.6 pair part=2.04e+14 element part=3.86e+17 total=3.86e+17 =  69.26 d
+  scenario f: alpha=0.06 beta=100.0 k=12
+    drum <= 61: P=5.77e+17 n_u=4.85e+08 n_v=2.43e+08 pairs/u=1189388397.9 pair part=3.46e+16 element part=9.71e+10 total=3.83e+16 =   6.88 d
+    drum <= 67: P=2.84e+17 n_u=2.79e+09 n_v=1.39e+09 pairs/u=101955665.1 pair part=1.71e+16 element part=5.58e+11 total=1.89e+16 =   3.39 d
+    drum <= 71: P=1.40e+17 n_u=1.65e+10 n_v=8.25e+09 pairs/u=8499644.7 pair part=8.41e+15 element part=3.30e+12 total=9.32e+15 =   1.67 d
+    drum <= 73: P=6.91e+16 n_u=9.89e+10 n_v=4.95e+10 pairs/u= 698600.9 pair part=4.15e+15 element part=1.98e+13 total=4.62e+15 =   0.83 d
+    drum <= 79: P=3.41e+16 n_u=6.18e+11 n_v=3.09e+11 pairs/u=  55207.9 pair part=2.05e+15 element part=1.24e+14 total=2.39e+15 =   0.43 d
+    drum <= 83: P=1.69e+16 n_u=3.96e+12 n_v=1.98e+12 pairs/u=   4258.3 pair part=1.01e+15 element part=7.91e+14 total=1.91e+15 =   0.34 d
+    drum <= 89: P=8.33e+15 n_u=2.62e+13 n_v=1.31e+13 pairs/u=    317.5 pair part=5.00e+14 element part=5.25e+15 total=5.80e+15 =   1.04 d
+    drum <= 97: P=4.12e+15 n_u=1.82e+14 n_v=9.09e+13 pairs/u=     22.7 pair part=2.47e+14 element part=3.64e+16 total=3.66e+16 =   6.58 d
+    drum <=101: P=2.04e+15 n_u=1.29e+15 n_v=6.43e+14 pairs/u=      1.6 pair part=1.22e+14 element part=2.57e+17 total=2.57e+17 =  46.17 d
+
+====================================================================================================
+5b. Model with MEASURED kernel costs (bench1/raw/run_1.txt, bench2/raw/run_1.txt)
+====================================================================================================
+today (user profile): 7.23e+16 cycles = 13.0 days at the assumed 6.45e+10 cycles/s
+configuration                                  k  beta  zen |      n_u      n_v v/window cyc/pair |     join    build     tail gath+sort |    total  hours x faster
+drum <=89, current lists, exact windows        8   223  1.0 | 3.60e+13 9.57e+12      116    0.455 | 2.95e+15 8.42e+14 3.03e+15  1.23e+16 | 1.91e+16   82.3      3.8
+drum <=89, current lists, exact windows       12   223  1.0 | 3.60e+13 9.57e+12      116    0.506 | 2.95e+15 1.26e+15 1.84e+14  1.23e+16 | 1.67e+16   71.9      4.3
+drum <=83, re-balanced, cell-major            14   223  1.0 | 3.96e+12 1.98e+12     2129    0.084 | 1.11e+15 3.05e+14 9.14e+13  1.76e+15 | 3.27e+15   14.1     22.1
+drum <=79, re-balanced, cell-major            14   223  1.0 | 6.18e+11 3.09e+11    27604    0.061 | 2.02e+15 4.76e+13 1.84e+14  2.76e+14 | 2.52e+15   10.9     28.6
+drum <=73, re-balanced, cell-major            14   223  1.0 | 9.89e+10 4.95e+10   349300    0.059 | 4.05e+15 7.62e+12 3.70e+14  4.41e+13 | 4.47e+15   19.3     16.2
+
+drum <=89, current lists, exact windows        8   223  1.5 | 3.60e+13 9.57e+12      116    0.683 | 4.43e+15 1.26e+15 3.03e+15  1.23e+16 | 2.10e+16   90.5      3.4
+drum <=89, current lists, exact windows       12   223  1.5 | 3.60e+13 9.57e+12      116    0.759 | 4.43e+15 1.89e+15 1.84e+14  1.23e+16 | 1.88e+16   81.0      3.8
+drum <=83, re-balanced, cell-major            14   223  1.5 | 3.96e+12 1.98e+12     2129    0.126 | 1.66e+15 4.57e+14 9.14e+13  1.76e+15 | 3.97e+15   17.1     18.2
+drum <=79, re-balanced, cell-major            14   223  1.5 | 6.18e+11 3.09e+11    27604    0.091 | 3.03e+15 7.14e+13 1.84e+14  2.76e+14 | 3.56e+15   15.3     20.3
+drum <=73, re-balanced, cell-major            14   223  1.5 | 9.89e+10 4.95e+10   349300    0.088 | 6.08e+15 1.14e+13 3.70e+14  4.41e+13 | 6.51e+15   28.0     11.1
+
+drum <=89, current lists, exact windows        8   100  1.0 | 3.60e+13 9.57e+12      116    0.455 | 2.95e+15 8.42e+14 3.03e+15  5.51e+15 | 1.23e+16   53.1      5.9
+drum <=89, current lists, exact windows       12   100  1.0 | 3.60e+13 9.57e+12      116    0.506 | 2.95e+15 1.26e+15 1.84e+14  5.51e+15 | 9.91e+15   42.7      7.3
+drum <=83, re-balanced, cell-major            14   100  1.0 | 3.96e+12 1.98e+12     2129    0.084 | 1.11e+15 3.05e+14 9.14e+13  7.91e+14 | 2.29e+15    9.9     31.5
+drum <=79, re-balanced, cell-major            14   100  1.0 | 6.18e+11 3.09e+11    27604    0.061 | 2.02e+15 4.76e+13 1.84e+14  1.24e+14 | 2.37e+15   10.2     30.5
+drum <=73, re-balanced, cell-major            14   100  1.0 | 9.89e+10 4.95e+10   349300    0.059 | 4.05e+15 7.62e+12 3.70e+14  1.98e+13 | 4.45e+15   19.2     16.2
+
+drum <=89, current lists, exact windows        8   100  1.5 | 3.60e+13 9.57e+12      116    0.683 | 4.43e+15 1.26e+15 3.03e+15  5.51e+15 | 1.42e+16   61.3      5.1
+drum <=89, current lists, exact windows       12   100  1.5 | 3.60e+13 9.57e+12      116    0.759 | 4.43e+15 1.89e+15 1.84e+14  5.51e+15 | 1.20e+16   51.8      6.0
+drum <=83, re-balanced, cell-major            14   100  1.5 | 3.96e+12 1.98e+12     2129    0.126 | 1.66e+15 4.57e+14 9.14e+13  7.91e+14 | 3.00e+15   12.9     24.1
+drum <=79, re-balanced, cell-major            14   100  1.5 | 6.18e+11 3.09e+11    27604    0.091 | 3.03e+15 7.14e+13 1.84e+14  1.24e+14 | 3.41e+15   14.7     21.2
+drum <=73, re-balanced, cell-major            14   100  1.5 | 9.89e+10 4.95e+10   349300    0.088 | 6.08e+15 1.14e+13 3.70e+14  1.98e+13 | 6.48e+15   27.9     11.2
+
+
+====================================================================================================
+6. Four-list splits for the re-tuned drums
+====================================================================================================
+drum <= 83: n_u = 3.958e+12, n_v = 1.978e+12
+   A (small, u side):      19845 entries, rings [7, 19, 43, 71] (+ rings 8 and 3 anywhere)
+   B (big,   u side):  199459260 entries, rings [29, 31, 37, 67, 79, 83]
+   C (small, v side):       9900 entries, rings [11, 13, 23, 61]
+   D (big,   v side):  199779840 entries, rings [5, 17, 41, 47, 53, 59, 73]
+   expected run of B per (a, chunk) for a chunk of 4e6 u: 201.6 elements
+drum <= 79: n_u = 6.181e+11, n_v = 3.089e+11
+   A (small, u side):       3120 entries, rings [5, 11, 17, 79] (+ rings 8 and 3 anywhere)
+   B (big,   u side):  198099000 entries, rings [31, 41, 47, 59, 61, 67]
+   C (small, v side):       1638 entries, rings [7, 43, 53]
+   D (big,   v side):  188606880 entries, rings [13, 19, 23, 29, 37, 71, 73]
+   expected run of B per (a, chunk) for a chunk of 4e6 u: 1282.1 elements
+
+====================================================================================================
+7. Processing the window in m ordered sub-windows (stop at the first that contains a solution)
+====================================================================================================
+today (a): full window = 6.155e+16 cycles
+   expected solutions below N0 in window = 2.9:  m=1: exp  1.00 worst  1.00 | m=2: exp  0.73 worst  1.19 | m=4: exp  0.72 worst  1.56 | m=8: exp  0.73 worst  1.87 | m=16: exp  0.75 worst  2.10
+   expected solutions below N0 in window = 1.0:  m=1: exp  1.00 worst  1.00 | m=2: exp  0.95 worst  1.19 | m=4: exp  1.12 worst  1.56 | m=8: exp  1.26 worst  1.87 | m=16: exp  1.37 worst  2.10
+   expected solutions below N0 in window = 0.5:  m=1: exp  1.00 worst  1.00 | m=2: exp  1.06 worst  1.19 | m=4: exp  1.31 worst  1.56 | m=8: exp  1.52 worst  1.87 | m=16: exp  1.68 worst  2.10
+bit-parallel (f): full window = 1.914e+15 cycles
+   expected solutions below N0 in window = 2.9:  m=1: exp  1.00 worst  1.00 | m=2: exp  0.81 worst  1.32 | m=4: exp  0.66 worst  1.44 | m=8: exp  0.66 worst  1.70 | m=16: exp  0.79 worst  2.22
+   expected solutions below N0 in window = 1.0:  m=1: exp  1.00 worst  1.00 | m=2: exp  1.06 worst  1.32 | m=4: exp  1.03 worst  1.44 | m=8: exp  1.15 worst  1.70 | m=16: exp  1.45 worst  2.22
+   expected solutions below N0 in window = 0.5:  m=1: exp  1.00 worst  1.00 | m=2: exp  1.17 worst  1.32 | m=4: exp  1.21 worst  1.44 | m=8: exp  1.38 worst  1.70 | m=16: exp  1.77 worst  2.22
+(relative to processing the whole window at once; 'worst' = no smaller solution exists, every sub-window is needed)

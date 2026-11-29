@@ -1,0 +1,11 @@
+# drv: core 3.215 GHz (imul chain) TSC 2.100 GHz n_u=1048576 n_v=524288 reps=3
+# w=8000 pairs=8324936240 (7939.3 per u)
+copies14    w=8000  nB=256  k=14 m=1 | cyc/pair 0.0650 (med 0.0675) | bld/entry-ring 5.98 | visits/cell 16384 | cyc/visit: total-build 14.81 loop 14.55 AND-only(sink) 13.04 | row lines 892 (56 KB) | k-surv 453334 k14-surv 453334 h 01bba5db7b17635f
+copies12    w=8000  nB=256  k=12 m=1 | cyc/pair 0.0775 (med 0.0784) | bld/entry-ring 5.77 | visits/cell 16384 | cyc/visit: total-build 18.15 loop 17.92 AND-only(sink) 10.35 | row lines 732 (46 KB) | k-surv 1835946 k14-surv 453334 h 01bba5db7b17635f
+copies14    w=8000  nB=256  k=14 m=3 | cyc/pair 0.0860 (med 0.0997) | bld/entry-ring 5.92 | visits/cell 16384 | cyc/visit: total-build 20.03 loop 19.24 AND-only(sink) 16.32 | row lines 2676 (167 KB) | k-surv 453334 k14-surv 453334 h 01bba5db7b17635f
+copies12    w=8000  nB=256  k=12 m=3 | cyc/pair 0.0960 (med 0.0963) | bld/entry-ring 5.70 | visits/cell 16384 | cyc/visit: total-build 22.76 loop 22.09 AND-only(sink) 15.08 | row lines 2196 (137 KB) | k-surv 1835946 k14-surv 453334 h 01bba5db7b17635f
+# w=32000 pairs=32526795472 (31020.0 per u)
+copies14    w=32000 nB=256  k=14 m=1 | cyc/pair 0.0744 (med 0.0794) | bld/entry-ring 7.50 | visits/cell 62534 | cyc/visit: total-build 18.45 loop 18.37 AND-only(sink) 14.75 | row lines 892 (56 KB) | k-surv 1771183 k14-surv 1771183 h 5aefc185ba314164
+copies12    w=32000 nB=256  k=12 m=1 | cyc/pair 0.0839 (med 0.0842) | bld/entry-ring 7.55 | visits/cell 62534 | cyc/visit: total-build 20.94 loop 20.87 AND-only(sink) 11.83 | row lines 732 (46 KB) | k-surv 7174814 k14-surv 1771183 h 5aefc185ba314164
+copies14    w=32000 nB=256  k=14 m=3 | cyc/pair 0.0951 (med 0.0962) | bld/entry-ring 7.96 | visits/cell 62534 | cyc/visit: total-build 23.69 loop 23.45 AND-only(sink) 19.08 | row lines 2676 (167 KB) | k-surv 1771183 k14-surv 1771183 h 5aefc185ba314164
+copies12    w=32000 nB=256  k=12 m=3 | cyc/pair 0.0930 (med 0.1069) | bld/entry-ring 7.00 | visits/cell 62534 | cyc/visit: total-build 23.29 loop 23.09 AND-only(sink) 17.05 | row lines 2196 (137 KB) | k-surv 7174814 k14-surv 1771183 h 5aefc185ba314164

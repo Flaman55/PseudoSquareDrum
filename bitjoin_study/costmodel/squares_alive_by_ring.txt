@@ -1,0 +1,11 @@
+Squares n^2 in [10^25, 1.23*10^25) still alive after all rings up to p
+(= number of n in [3162277660169, 3507135583351) that are odd and coprime to every odd prime <= p):
+p = 83 : 42400998830
+p = 89 : 41924583492
+p = 131 : 38967965436
+p = 157 : 37653472750
+p = 163 : 37422467187
+p = 181 : 36573542351
+p = 199 : 35828836710
+p = 379 : 32347117619   (final; see squares_exact.txt)
+Produce any other row with: ./count_squares 3162277660169 3507135583351 <p> [sums]

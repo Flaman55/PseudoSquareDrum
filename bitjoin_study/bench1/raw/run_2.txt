@@ -1,0 +1,13 @@
+config: n_v=2^21 n_u=2^22 K=2^62 Wk=115*2^41 (mean window 115 v), reps=7
+clock: imul-chain calibration -> core frequency 3.8609 GHz ; TSC 2.3000 GHz
+builder check: 111 blocks x 14 rings, B=512: naive==definition: ok ; barrel/fast/fast2/movemask identical to naive: ok
+reference: pairs=482335106 (114.998 per u, max window 161) ; survivors after 4 rings 28979896 (1 in 16.64), 8 rings 1752184 (1 in 275.3), 12 rings 106556 (1 in 4527), 14 rings 26568 (1 in 18155)
+
+== join kernels (time includes row building for K1) ==
+kernel                      k   ns/pair  cyc/pair      xK0     cyc/u   bld c/v  join c/u hot bytes  survivors (ring count) ; spread med/min, max/min ; GHz
+K0 scalar (align 0)         8    1.6116    6.2228   1.0000    715.61         -         -     42596  1752184 (8) ; 1.024 1.060 ; 3.861
+K0 scalar (align 16)        8    1.7858    6.8111   1.0945    783.27         -         -     42596  1752184 (8) ; 1.021 1.054 ; 3.814
+K0 scalar (align 32)        8    1.6190    6.2323   1.0015    716.70         -         -     42596  1752184 (8) ; 1.003 1.081 ; 3.849
+K0 scalar (align 48)        8    1.7187    6.6299   1.0654    762.42         -         -     42596  1752184 (8) ; 1.002 1.051 ; 3.857
+                          K0 baseline for the xK0 column = fastest placement: 6.2228 cycles/pair (slowest placement 6.8111, +9.5%)
+K0w 2B tbl (align 0)        8    1.7483    6.7449   1.0839    775.65         -         -     84232  1752184 (8) ; 1.002 1.094 ; 3.858

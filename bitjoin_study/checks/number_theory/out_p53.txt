@@ -1,0 +1,3 @@
+P 53 delta 1.0382616751e-06 X 38525933 W 120120 wheelprimes 5 classes 180 KB 323 nw 6 nonsq 2 squares 825 expected_squares 825 SQ_OK time 0.00
+SOL 53 22000801 22.842589
+SOL 53 28182001 29.260292

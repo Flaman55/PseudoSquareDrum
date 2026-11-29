@@ -1,0 +1,8 @@
+verify_drum11  Tue Nov 17 22:48:14 CET 2026  range 1269739:1272139
+cpu:  AMD Ryzen 9 5900X 12-Core Processor
+drum10  CHUNKS 1269739:1272139  matches=1407989319680  survivors=5460923  nonsq=0  best=0  time=182.83s
+drum11  CHUNKS 1269739:1272139  matches=1407989319680  survivors=5460923  nonsq=0  best=0  time=90.39s
+drum11  CHUNKS 1269739:1272139  matches=1407989319680  survivors=5460923  nonsq=0  best=0  time=92.85s
+drum10  CHUNKS 1269739:1272139  matches=1407989319680  survivors=5460923  nonsq=0  best=0  time=181.10s
+N0 chunk  drum11  CHUNKS 3195297:3195298  matches=1476796295  survivors=5710  nonsq=1  best=12299505549823064272744801  time=0.91s
+RESULT: counts identical to drum9 in all four runs, N0 found: OK

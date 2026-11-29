@@ -1,0 +1,6 @@
+# drv: core 3.210 GHz (imul chain) TSC 2.100 GHz n_u=1048576 n_v=524288 reps=3
+# w=23650 pairs=24236853015 (23114.1 per u)
+copies14    w=23650 nB=256  k=14 m=1 | cyc/pair 0.0646 (med 0.0655) | bld/entry-ring 6.57 | visits/cell 46726 | cyc/visit: total-build 15.86 loop 15.76 AND-only(sink) 15.11 | row lines 892 (56 KB) | k-surv 1319907 k14-surv 1319907 h effd9601f28c9e97
+copies12    w=23650 nB=256  k=12 m=1 | cyc/pair 0.0784 (med 0.0824) | bld/entry-ring 6.93 | visits/cell 46726 | cyc/visit: total-build 19.40 loop 19.30 AND-only(sink) 12.05 | row lines 732 (46 KB) | k-surv 5348093 k14-surv 1319907 h effd9601f28c9e97
+copies14    w=23650 nB=256  k=14 m=3 | cyc/pair 0.0872 (med 0.0932) | bld/entry-ring 6.83 | visits/cell 46726 | cyc/visit: total-build 21.55 loop 21.25 AND-only(sink) 20.29 | row lines 2676 (167 KB) | k-surv 1319907 k14-surv 1319907 h effd9601f28c9e97
+copies12    w=23650 nB=256  k=12 m=3 | cyc/pair 0.0947 (med 0.1010) | bld/entry-ring 6.80 | visits/cell 46726 | cyc/visit: total-build 23.54 loop 23.28 AND-only(sink) 15.31 | row lines 2196 (137 KB) | k-surv 5348093 k14-surv 1319907 h effd9601f28c9e97

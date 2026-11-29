@@ -1,0 +1,4 @@
+P 37 delta 1.8154420430e-05 X 2203320 W 9240 wheelprimes 4 classes 30 KB 241 nw 4 nonsq 3 squares 224 expected_squares 224 SQ_OK time 0.00
+SOL 37 1083289 19.666484
+SOL 37 2031649 36.883410
+SOL 37 2043001 37.089499

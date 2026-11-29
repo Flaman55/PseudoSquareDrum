@@ -3,7 +3,8 @@
 Author: Artur Flamandzki.
 
 Code and measurements for the paper *Searching for pseudosquares on one desktop computer: a
-meet-in-the-middle drum, a bit-parallel funnel and memory traffic* (A. Flamandzki, 2026). The
+meet-in-the-middle drum, a bit-parallel funnel and memory traffic* (A. Flamandzki, 2026,
+https://doi.org/10.5281/zenodo.24661069). The
 final program and the verified result L_379 = L_383 = L_389 = 12299505549823064272744801 are in
 https://github.com/Flaman55/PseudoSquareSearch (paper: https://doi.org/10.5281/zenodo.24659268).
 
